@@ -71,4 +71,4 @@ jupyter notebook
 Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Jupyter Notebook
 
 ## Author
-**Your Name** · B.Tech Artificial Intelligence and Data Science
+**Dhuriya.D** · B.Tech Artificial Intelligence and Data Science
